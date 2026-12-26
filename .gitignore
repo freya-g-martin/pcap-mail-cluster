@@ -1,0 +1,8 @@
+# freya-g-martin/pcap-mail-cluster
+.idea/
+coverage/
+*.bak
+.vscode/
+.cache/
+*.db
+*.sqlite
