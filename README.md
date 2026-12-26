@@ -1,0 +1,1 @@
+DuckDB SQL query that loads a capture CSV path argument, groups duplicate extracted email addresses into clusters, and formats line-buffered key=value rows.
